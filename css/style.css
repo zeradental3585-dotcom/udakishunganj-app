@@ -361,3 +361,5 @@ nav.site a.nav-w { color: #0369a1; font-weight: 800; }
 .yj-t-go { font-weight: 800; color: var(--c); margin-top: auto; }
 @media (max-width: 640px) { .yj-grid { grid-template-columns: 1fr; } .yj-hero h1 { font-size: 22px; } .yj-btn { font-size: 16px; } }
 .cta-yojana { background: linear-gradient(135deg, #be185d, #ea580c); margin-bottom: 10px; }
+footer.site .foot-links { font-size: 14px; line-height: 2; }
+footer.site .foot-links a { white-space: nowrap; }
